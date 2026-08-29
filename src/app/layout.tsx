@@ -21,7 +21,7 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://braxen.org"),
   title: {
-    default: "BRAXEN | Arquitectura Digital de Alta Conversión",
+    default: "BRAXEN | Desarrollo Web de Alta Conversión para PyMEs",
     template: "%s | BRAXEN",
   },
   description:
@@ -89,15 +89,17 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "BRAXEN",
+  description:
+    "Agencia de desarrollo web y soluciones digitales para PyMEs. Diseño web de alta conversión, e-commerce, automatizaciones y WhatsApp bots.",
   image:
     "https://res.cloudinary.com/dc5mgva7a/image/upload/q_auto,f_auto/v1773164450/Logo_Braxen_ojzojg.webp",
   "@id": "https://braxen.org",
   url: "https://braxen.org",
-  telephone: "",
+  telephone: "+591132740347",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "",
     addressLocality: "Buenos Aires",
+    addressRegion: "Buenos Aires",
     addressCountry: "AR",
   },
   geo: {
@@ -105,6 +107,11 @@ const jsonLd = {
     latitude: -34.6037,
     longitude: -58.3816,
   },
+  areaServed: {
+    "@type": "Country",
+    name: "Argentina",
+  },
+  priceRange: "$$$",
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: [
@@ -117,7 +124,7 @@ const jsonLd = {
     opens: "09:00",
     closes: "18:00",
   },
-  sameAs: [],
+  sameAs: ["https://www.instagram.com/braxen.studio/"],
 };
 
 /* ===== LAYOUT ===== */
@@ -128,7 +135,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="es"
+      lang="es-AR"
       className={`${inter.variable} ${spaceGrotesk.variable} h-full antialiased`}
     >
       <head>

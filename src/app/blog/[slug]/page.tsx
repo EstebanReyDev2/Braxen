@@ -70,5 +70,40 @@ export default async function BlogPostPage({ params }: Props) {
     );
   }
 
-  return <BlogArticle post={post} />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            headline: post.title,
+            description: post.excerpt,
+            image: post.image,
+            datePublished: post.date,
+            dateModified: post.date,
+            author: {
+              "@type": "Organization",
+              name: "BRAXEN",
+              url: "https://braxen.org",
+            },
+            publisher: {
+              "@type": "Organization",
+              name: "BRAXEN",
+              logo: {
+                "@type": "ImageObject",
+                url: "https://res.cloudinary.com/dc5mgva7a/image/upload/q_auto,f_auto/v1773164450/Logo_Braxen_ojzojg.webp",
+              },
+            },
+            mainEntityOfPage: {
+              "@type": "WebPage",
+              "@id": `https://braxen.org/blog/${post.slug}/`,
+            },
+          }),
+        }}
+      />
+      <BlogArticle post={post} />
+    </>
+  );
 }

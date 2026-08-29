@@ -52,7 +52,7 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
           <div className="w-full h-full">
             <img
               src="https://res.cloudinary.com/dc5mgva7a/image/upload/q_auto,f_auto/v1773164450/Logo_Braxen_ojzojg.webp"
-              alt="BRAXEN - Elite Digital Engineering Logo"
+              alt="BRAXEN — Agencia de desarrollo web y soluciones digitales en Buenos Aires"
               className="w-full h-full object-contain opacity-40 md:opacity-30 gpu-boost"
             />
           </div>
@@ -101,7 +101,7 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="text-[14vw] sm:text-7xl lg:text-[7.5rem] font-display font-black tracking-tighter leading-[0.8] z-20 bg-clip-text text-transparent bg-gradient-to-b from-gray-300 from-30% to-brand-cyan/60 px-2 pb-2 block"
           >
-            ARQUITECTURA
+            DESARROLLO
           </motion.span>
 
           <motion.span
@@ -110,7 +110,7 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-[14vw] sm:text-7xl lg:text-[7.5rem] font-display font-black tracking-tighter leading-[0.8] z-20 relative -mt-1 md:-mt-4 bg-clip-text text-transparent bg-gradient-to-b from-gray-300 from-30% to-brand-cyan/60 px-2 pb-2 block"
           >
-            DIGITAL
+            WEB
           </motion.span>
         </h1>
 

@@ -7,7 +7,7 @@ import { MessageSquareText } from "lucide-react";
 export default function FloatingContact() {
   return (
     <motion.a
-      href="https://wa.me/5491125196436?text=Hola,%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto."
+      href="https://wa.me/591132740347?text=Hola,%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto."
       target="_blank"
       rel="noopener noreferrer"
       initial={{ opacity: 0, scale: 0.8 }}

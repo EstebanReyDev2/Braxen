@@ -23,6 +23,22 @@ export default function FooterSection() {
 
         <div className="flex flex-col items-center md:items-end gap-6 mb-8 md:mb-0">
           <a
+            href="https://www.instagram.com/braxen.studio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 text-gray-500 hover:text-brand-cyan transition-all group"
+            aria-label="Instagram de BRAXEN"
+          >
+            <img
+              src="/instagram-logo-facebook-2-svgrepo-com.svg"
+              alt=""
+              className="w-5 h-5 group-hover:scale-110 transition-transform"
+            />
+            <span className="text-[10px] uppercase tracking-[0.3em] font-mono">
+              @braxen.studio
+            </span>
+          </a>
+          <a
             href="#hero"
             className="flex items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-gray-500 hover:text-brand-cyan transition-all"
           >

@@ -33,7 +33,7 @@ export default function ContactModal({
 
   const handleWhatsappClick = () => {
     window.open(
-      "https://wa.me/5491125196436?text=Hola,%20me%20interesa%20iniciar%20un%20proyecto%20con%20BRAXEN.",
+      "https://wa.me/591132740347?text=Hola,%20me%20interesa%20iniciar%20un%20proyecto%20con%20BRAXEN.",
       "_blank"
     );
   };

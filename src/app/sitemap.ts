@@ -1,32 +1,24 @@
 import type { MetadataRoute } from "next";
+import { posts } from "@/data/blog";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
+  const homepage: MetadataRoute.Sitemap = [
     {
-      url: "https://braxen.org",
+      url: "https://braxen.org/",
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,
     },
-    {
-      url: "https://braxen.org/#services",
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: "https://braxen.org/#work",
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: "https://braxen.org/#contact",
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
   ];
+
+  const blogArticles: MetadataRoute.Sitemap = posts.map((post) => ({
+    url: `https://braxen.org/blog/${post.slug}/`,
+    lastModified: new Date(post.date),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...homepage, ...blogArticles];
 }
